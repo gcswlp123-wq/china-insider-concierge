@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gcswlp123-wq.github.io/china-insider-concierge/sitemap.xml
